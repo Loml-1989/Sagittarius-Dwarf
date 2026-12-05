@@ -16,7 +16,7 @@ The VERY tiny USB C microcontroller dev board themed after the Sagittarius Dwarf
 
 | Schematic | PCB Layout |
 | :-------: | :--------: |
-| ![Schematic](sag_sche.png) | ![PCB Layout](2026-11-13-213714_hyprshot.png) |
+| ![Schematic](assets/sag_sche.png) | ![PCB Layout](assets/2026-11-13-213714_hyprshot.png) |
 
 ---
 
