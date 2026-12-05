@@ -12,6 +12,13 @@ The VERY tiny USB C microcontroller dev board themed after the Sagittarius Dwarf
 | ![Top View](assets/top.png) | ![Isometric View](assets/isometric.png) | ![Bottom View](assets/bottom.png) |
 
 ---
+## Schematic & PCB Layout
+
+| Schematic | PCB Layout |
+| :-------: | :--------: |
+| ![Schematic](sag_sche.png) | ![PCB Layout](2026-11-13-213714_hyprshot.png) |
+
+---
 
 ## Features
 - **Very Compact Footprint:** Only 10.5mm x 10mm, barely larger than the USB C plug.
