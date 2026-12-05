@@ -3,7 +3,7 @@ title: "Sagittarius Dwarf"
 github: "https://github.com/Loml-1989/Sagittarius-Dwarf"
 description: "This is a ATtiny1616 based TINY dev board."
 created_at: "2026-11-13"
-total_time: "1h 36m"
+total_time: "1h 48m"
 ---
 
 # November 13, 2026: Completed the Schematics
@@ -34,4 +34,16 @@ Ok so first of all i added some graphics because they are a must of course. Then
 
 **Total time spent: 6m**
 
+# December 5, 2026: Made changes as requested
+<!-- fabricate:entry 4795 -->
+
+I made few changes as requested.
+1. Added PCB and Schematic into the README.md file
+2. updated and made the BOM more detailed
+3. Add photos of carts instead of product page
+4. Added a hot plate to solder the SMD components instead of the old very sketchy method using sand and a pan. So now its more safer and easier as i am very new to soldering.
+
+![](https://fabricate.hackclub-assets.com/b54fe3e8046ca514c2f30e9dc155a9612b45f0d2ebab26423201804c34ee7bec/image-png/image.png)
+
+**Total time spent: 12m**
 
