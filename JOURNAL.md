@@ -3,7 +3,7 @@ title: "Sagittarius Dwarf"
 github: "https://github.com/Loml-1989/Sagittarius-Dwarf"
 description: "This is a ATtiny1616 based TINY dev board."
 created_at: "2026-11-13"
-total_time: "1h 48m"
+total_time: "1h 54m"
 ---
 
 # November 13, 2026: Completed the Schematics
@@ -46,4 +46,15 @@ I made few changes as requested.
 ![](https://fabricate.hackclub-assets.com/b54fe3e8046ca514c2f30e9dc155a9612b45f0d2ebab26423201804c34ee7bec/image-png/image.png)
 
 **Total time spent: 12m**
+
+# December 10, 2026: Made changes
+<!-- fabricate:entry 5767 -->
+
+I changed the following things according to what the reviewer requested: 
+1. Placed USB-C port on the board edge.
+2. Removed the floating labels in the schematics.
+
+![](https://fabricate.hackclub-assets.com/72ac588087cbeda9988210465f4f3ceda3a60b6b41798c54523eea127c4f9299/image-png/image.png)
+
+**Total time spent: 6m**
 
