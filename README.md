@@ -41,4 +41,16 @@ The VERY tiny USB C microcontroller dev board themed after the Sagittarius Dwarf
 	    4. **`G`**: **`GND`** ground.
 
 ---
+
+## Building & Flashing Firmware
+A basic WS2812B LED blink example is available in [firmware/blink.ino](firmware/blink.ino) (uses `PIN_PA6` for `DIN`).
+
+1. Install **megaTinyCore** by Spence Konde via Arduino IDE Boards Manager.
+2. Select **Board**: `ATtiny1616`
+3. Select **Clock**: `20 MHz internal`
+4. Connect a UPDI programmer to the `U`, `+`, and `G` pads.
+5. Open [firmware/blink.ino](firmware/blink.ino) and click Upload.
+6. DONE! 
+
+---
 Dedicated to Black holes <3
