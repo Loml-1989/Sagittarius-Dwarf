@@ -3,7 +3,7 @@ title: "Sagittarius Dwarf"
 github: "https://github.com/Loml-1989/Sagittarius-Dwarf"
 description: "This is a ATtiny1616 based TINY dev board."
 created_at: "2026-11-13"
-total_time: "2h"
+total_time: "2h 6m"
 ---
 
 # November 13, 2026: Completed the Schematics
@@ -63,6 +63,15 @@ I changed the following things according to what the reviewer requested:
 
 I push because I had forgotten to do so and there isn't anything else to write here so i am just going to make it long enough so that the 150 words are achieved.
 ![](https://fabricate.hackclub-assets.com/67d8e84e2f0d773b58e260c047795814ab52ca89f3e4782588f4b3a5b638abc2/image-png/image.png)
+
+**Total time spent: 6m**
+
+# December 11, 2026 (entry 2): Added firmware
+<!-- fabricate:entry 5936 -->
+
+I make a simple LED blink firmware for this as the reviewer requested to add a firmware for this. Its using tinyNeoPixel and it simply blinks the on board LED.
+
+![](https://fabricate.hackclub-assets.com/afe9a36dc3097298ade685aeb9500762245fd2fecf41f493e4332bae7ce8b04a/image-png/image.png)
 
 **Total time spent: 6m**
 
